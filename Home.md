@@ -1,6 +1,6 @@
 ### Table of Contents
 * Team<br/>
-[Roles](AdopseTeam/IMDB/wiki/Roles)
+[Roles](/IMDB/wiki/Roles)
 
 
 
