@@ -7,4 +7,6 @@
 * Development<br/>
 Full stack: [Γιαπαντζής Γρηγόρης](github.com/giapa)<br/>
 Backend: [Ελένη Κατσέπα](github.com/elenhka98)<br/>
+
+* UX / Testing<br/>
 Frontend: [Σταυρούλα Καλαμπαλίκη](github.com/movariemai)
