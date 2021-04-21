@@ -7,11 +7,11 @@
 * Development<br/>
 Full stack: [Γιαπαντζής Γρηγόρης](github.com/giapa)<br/>
 Backend: [Σαλαμπάσης Σάββας](github.com/savvas23)<br/>
-Frontend: [Ελένη Κατσέπα](github.com/elenhka98)
+Frontend: [Ελένη Κατσέπα](github.com/elenhka98)<br/>
 [Χρήστος Παυλίδης](github.com/it164782)
 ***
 * UX / Testing<br/>
 [Σταυρούλα Καλαμπαλίκη](github.com/movariemai)
 ***
-* DevOps
+* DevOps <br/>
 [Γιαπαντζής Γρηγόρης](github.com/giapa)
