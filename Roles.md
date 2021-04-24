@@ -15,3 +15,6 @@ Frontend: [Ελένη Κατσέπα](github.com/elenhka98)<br/>
 ***
 * DevOps <br/>
 [Γιαπαντζής Γρηγόρης](github.com/giapa)
+***
+* QA <br/>
+[Γιαπαντζής Γρηγόρης](github.com/giapa)
