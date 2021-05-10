@@ -20,6 +20,14 @@
 
 **11/4/2021**
 * Session 5:
+  * Application Deploy to Remote Domain/Database [Here](http://adopse-imdb.herokuapp.com/)
   * Review των completed λειτουργιών της εφαρμογής (User Management,Bug Fixes)
   * Τελικο Edit των [Functional Requirements](https://docs.google.com/spreadsheets/d/1mJe4PGLmBwhBeKc8GGaGJZGDGL1eHXw110U87xwTIAY/edit#gid=0)
   * Ανάθεση των επόμενων Task
+
+**8/5/2021**
+* Session 6:
+  * Review των completed λειτουργιών της εφαρμογής (Watchlist,Bug Fixes)
+  * Review του Frontend και του Responsiveness της εφαρμογής
+  * Προετοιμασία για Testing της εφαρμογής
+
