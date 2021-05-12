@@ -8,6 +8,3 @@
   * [Database](https://github.com/AdopseTeam/IMDB/wiki/Database)
   * [Heroku](https://github.com/AdopseTeam/IMDB/wiki/Host-Domain---Heroku)
   * [GitHub Intergration](https://github.com/AdopseTeam/IMDB/wiki/GitHub-Intergration)
-
-
-
