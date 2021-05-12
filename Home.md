@@ -5,7 +5,7 @@
   * [Functional Requirements](https://github.com/AdopseTeam/IMDB/wiki/Functional-Requirements)
 
 * Application Deployment<br/>
-
+  * [Database](https://github.com/AdopseTeam/IMDB/wiki/Database)
 
 
 
