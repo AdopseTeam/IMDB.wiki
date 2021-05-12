@@ -4,6 +4,7 @@
   * [Meetings](https://github.com/AdopseTeam/IMDB/wiki/Meetings)<br/>
   * [Functional Requirements](https://github.com/AdopseTeam/IMDB/wiki/Functional-Requirements)
 
+* Application Deployment<br/>
 
 
 
