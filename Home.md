@@ -6,6 +6,7 @@
 
 * Application Deployment<br/>
   * [Database](https://github.com/AdopseTeam/IMDB/wiki/Database)
+  * [Heroku](https://github.com/AdopseTeam/IMDB/wiki/Host-Domain---Heroku)
 
 
 
