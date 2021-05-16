@@ -20,3 +20,4 @@ Frontend: [Ελένη Κατσέπα](github.com/elenhka98)<br/>
 ***
 * QA <br/>
 [Γιαπαντζής Γρηγόρης](github.com/giapa)<br/>
+[Ελένη Κατσέπα](github.com/elenhka98)
