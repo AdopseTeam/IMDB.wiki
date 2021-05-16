@@ -6,7 +6,7 @@
 
 * Application Design
   * [Logo](https://github.com/AdopseTeam/IMDB/wiki/Logo)
-  * [Prototype](#)
+  * [Prototype](https://github.com/AdopseTeam/IMDB/wiki/Protoype)
 
 * Application Deployment<br/>
   * [Database](https://github.com/AdopseTeam/IMDB/wiki/Database)
