@@ -14,3 +14,6 @@
   * [GitHub Intergration](https://github.com/AdopseTeam/IMDB/wiki/GitHub-Intergration)
 
 * Testing
+ [UI automation tests](https://github.com/AdopseTeam/ReviewUITesting)
+
+[Project presentation](https://docs.google.com/presentation/d/14z8rB0r9iGvvsqASjQTn6m04WKIh3dbCDgIRTe9Qmv0/edit?usp=sharing)
