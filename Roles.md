@@ -12,7 +12,8 @@ Frontend: [Ελένη Κατσέπα](github.com/elenhka98)<br/>
 ***
 * UX / Testing<br/>
 [Σταυρούλα Καλαμπαλίκη](github.com/movariemai)<br/>
-[Ελένη Κατσέπα](github.com/elenhka98)
+[Ελένη Κατσέπα](github.com/elenhka98)<br/>
+[Γιαπαντζής Γρηγόρης](github.com/giapa)
 ***
 * DevOps <br/>
 [Γιαπαντζής Γρηγόρης](github.com/giapa)
