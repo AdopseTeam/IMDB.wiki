@@ -27,7 +27,13 @@
 
 **8/5/2021**
 * Session 6:
-  * Review των completed λειτουργιών της εφαρμογής (Watchlist,Bug Fixes)
+  * Review των completed λειτουργιών της εφαρμογής (Movie Watchlist for Registered Users)
   * Review του Frontend και του Responsiveness της εφαρμογής
+  * Bug Fixes
   * Προετοιμασία για Testing της εφαρμογής
 
+**15/5/2021**
+* Session 7:
+  * Review των completed λειτουργιών της εφαρμογής (Comments on Movies and Series,Cast)
+  * Review του Frontend και του Responsiveness της εφαρμογής
+  * Bug Fixes
