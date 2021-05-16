@@ -5,7 +5,7 @@
   * [Functional Requirements](https://github.com/AdopseTeam/IMDB/wiki/Functional-Requirements)
 
 * Application Design
-  * [Logo](#)
+  * [Logo](https://github.com/AdopseTeam/IMDB/wiki/Logo)
   * [Prototype](#)
 
 * Application Deployment<br/>
