@@ -2,7 +2,7 @@
 * Team<br/>
   * [Roles](https://github.com/AdopseTeam/IMDB/wiki/Roles)<br/>
   * [Meetings](https://github.com/AdopseTeam/IMDB/wiki/Meetings)<br/>
-  * [Functional Requirements](https://github.com/AdopseTeam/IMDB/wiki/Functional-Requirements)
+  * [Functional Requirements & Work Packages](https://github.com/AdopseTeam/IMDB/wiki/Functional-Requirements-&-Work-Packages)
 
 * Application Design
   * [Logo](https://github.com/AdopseTeam/IMDB/wiki/Logo)
