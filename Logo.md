@@ -1,0 +1,1 @@
+![Horizontal Logo](https://imgur.com/a/Cs7ieKE)
