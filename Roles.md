@@ -11,7 +11,8 @@ Frontend: [Ελένη Κατσέπα](github.com/elenhka98)<br/>
 [Χρήστος Παυλίδης](github.com/it164782)
 ***
 * UX / Testing<br/>
-[Σταυρούλα Καλαμπαλίκη](github.com/movariemai)
+[Σταυρούλα Καλαμπαλίκη](github.com/movariemai)<br/>
+[Ελένη Κατσέπα](github.com/elenhka98)
 ***
 * DevOps <br/>
 [Γιαπαντζής Γρηγόρης](github.com/giapa)
