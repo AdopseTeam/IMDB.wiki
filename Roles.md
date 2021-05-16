@@ -6,10 +6,13 @@
 [Σταυρούλα Καλαμπαλίκη](github.com/movariemai)<br/>
 ***
 * Development<br/>
-Full stack: [Γιαπαντζής Γρηγόρης](github.com/giapa)<br/>
-[Σαλαμπάσης Σάββας](github.com/savvas23)<br/>
-Frontend: [Ελένη Κατσέπα](github.com/elenhka98)<br/>
-[Χρήστος Παυλίδης](github.com/it164782)
+&nbsp;&nbsp;Full stack: 
+&nbsp;&nbsp;&nbsp;&nbsp;[Γιαπαντζής Γρηγόρης](github.com/giapa)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Σαλαμπάσης Σάββας](github.com/savvas23)<br/>
+&nbsp;&nbsp;Frontend: 
+&nbsp;&nbsp;&nbsp;&nbsp;[Ελένη Κατσέπα](github.com/elenhka98)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Σταυρούλα Καλαμπαλίκη](github.com/movariemai)<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;[Χρήστος Παυλίδης](github.com/it164782)
 ***
 * DevOps <br/>
 [Γιαπαντζής Γρηγόρης](github.com/giapa)
