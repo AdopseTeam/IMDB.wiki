@@ -11,7 +11,7 @@
 * Application Deployment<br/>
   * [Database](https://github.com/AdopseTeam/IMDB/wiki/Database)
   * [Heroku](https://github.com/AdopseTeam/IMDB/wiki/Host-Domain---Heroku)
-  * [GitHub Intergration](https://github.com/AdopseTeam/IMDB/wiki/GitHub-Intergration)
+  * [Container Registry - Docker Image](https://github.com/AdopseTeam/IMDB/wiki/Container-Registry---Docker-Image)
 
 * Testing
   * [UI automation tests](https://github.com/AdopseTeam/ReviewUITesting)
