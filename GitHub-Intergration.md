@@ -1,19 +1,35 @@
 # GitHub Intergration
 
-Our [Deployed Application](http://adopse-imdb.herokuapp.com/) can be very easily be updated by its provided **GitHub Intergration** from Heroku.
-This can be done just by using a **few simple commands!**
+Our [Deployed Application](http://adopse-imdb.herokuapp.com/) can be very easily be updated by its provided **Container Registry** from Heroku.
 
-### Create a new Git repository
-Initialize a git repository in a new or existing directory
+### Getting Started
+Make sure you have a working Docker installation (eg. docker ps) and that you’re logged in to Heroku (heroku login).
+Log in to Container Registry:
+
+
 ```
-$ cd my-project/
-$ git init
-$ heroku git:remote -a your-project-name
+$ heroku container:login
 ```
-### Deploy your application by running the follow command!
-Commit your code to the repository and **deploy it to Heroku using Git.**
+Get sample code (GitHub clone, your own code etc.)
 ```
-$ git add .
-$ git commit -am "make it better"
-$ git push heroku master
+$ git clone https://github.com/your-project.git
+```
+Navigate to the app’s directory and create a Heroku app:
+
+```
+$ heroku create
+```
+Build the image and push to Container Registry:
+
+```
+$ heroku container:push web
+```
+Then release the image to your app:
+
+```
+$ heroku container:release web
+```
+Now open the app in your browser:
+```
+$ heroku open
 ```
